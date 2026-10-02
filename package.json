@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.3.1",
+    "@astrojs/markdown-satteri": "^0.4.2",
     "@astrojs/mdx": "^8.0.1",
     "@astrojs/netlify": "^8.2.6",
     "@astrojs/node": "^11.1.6",
@@ -27,6 +28,9 @@
     "astro-expressive-code": "^0.44.2",
     "astro-loading-indicator": "^0.9.0",
     "date-fns": "^4.4.0",
+    "remark-gfm": "^4.0.1",
+    "remark-github-markdown-alerts": "^1.2.2",
+    "remark-html": "^16.0.1",
     "remark-sectionize": "^2.1.0",
     "tailwindcss": "^4.3.3",
     "tippy.js": "^6.3.7",

@@ -20,4 +20,5 @@ export default [
       },
     },
   },
+  { languageOptions: { globals: { process: true } } },
 ];

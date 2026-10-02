@@ -3,11 +3,14 @@ import mdx from "@astrojs/mdx";
 import netlify from "@astrojs/netlify";
 import node from "@astrojs/node";
 import sitemap from "@astrojs/sitemap";
-import tailwindcss from "@tailwindcss/vite";
+// import { satteri, satteriHeadingIdsPlugin } from "@astrojs/markdown-satteri";
+import { unified } from "@astrojs/markdown-remark";
 import expressiveCode from "astro-expressive-code";
 import { defineConfig } from "astro/config";
 import remarkSectionize from "remark-sectionize";
-import { unified } from "@astrojs/markdown-remark";
+import remarkGfm from "remark-gfm";
+import { remarkGitHubAlerts } from "remark-github-markdown-alerts";
+import tailwindcss from "@tailwindcss/vite";
 
 let adapter = netlify();
 
@@ -24,8 +27,15 @@ export default defineConfig({
 
   markdown: {
     processor: unified({
-      remarkPlugins: [remarkSectionize],
+      remarkPlugins: [
+        remarkSectionize,
+        remarkGfm,
+        [remarkGitHubAlerts, { mode: "component", alerts: { note: { iconElementHtml: "ℹ️ " } } }],
+      ],
     }),
+    // processor: satteri({
+    //   hastPlugins: [satteriHeadingIdsPlugin],
+    // }),
   },
 
   integrations: [

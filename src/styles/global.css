@@ -63,6 +63,16 @@ i {
   padding-bottom: 10px;
 }
 
+/* GitHub alert styling */
+.markdown-alert-note {
+  @apply p-4 border-l-4 border-l-blue-400 dark:border-l-blue-600
+}
+
+.markdown-alert-title {
+  @apply font-semibold text-lg
+}
+
+
 /* Blog extras comment styling */
 .comments-widget {
   /* margin: 0 auto 5px;
