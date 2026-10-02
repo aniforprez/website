@@ -26,9 +26,7 @@ const { class: className } = Astro.props;
       // Load theme preference
       const savedTheme = localStorage.getItem(this.STORAGE_KEY);
       if (!savedTheme) {
-        this.darkTheme = window.matchMedia(
-          "(prefers-color-scheme: dark)",
-        ).matches;
+        this.darkTheme = window.matchMedia("(prefers-color-scheme: dark)").matches;
       } else {
         this.darkTheme = savedTheme === "dark";
       }
@@ -36,10 +34,7 @@ const { class: className } = Astro.props;
       // Setup event listeners
       this.button.addEventListener("click", () => {
         this.darkTheme = !this.darkTheme;
-        localStorage.setItem(
-          this.STORAGE_KEY,
-          this.darkTheme ? "dark" : "light",
-        );
+        localStorage.setItem(this.STORAGE_KEY, this.darkTheme ? "dark" : "light");
       });
 
       // Listen for system theme changes

@@ -30,7 +30,10 @@ export default defineConfig({
       remarkPlugins: [
         remarkSectionize,
         remarkGfm,
-        [remarkGitHubAlerts, { mode: "component", alerts: { note: { iconElementHtml: "ℹ️ " } } }],
+        [
+          remarkGitHubAlerts,
+          { mode: "component", alerts: { note: { iconElementHtml: "ℹ️ " } } },
+        ],
       ],
     }),
     // processor: satteri({

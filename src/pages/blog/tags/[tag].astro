@@ -6,14 +6,12 @@ export const getStaticPaths = (async () => {
   const blog_posts = (await getCollection("blog"))
     .filter((post) => !post.data.draft)
     .sort(
-      (a, b) =>
-        (b.data.pubDate?.valueOf() || 0) - (a.data.pubDate?.valueOf() || 0),
+      (a, b) => (b.data.pubDate?.valueOf() || 0) - (a.data.pubDate?.valueOf() || 0),
     );
   const review_posts = (await getCollection("reviews"))
     .filter((post) => !post.data.draft)
     .sort(
-      (a, b) =>
-        (b.data.pubDate?.valueOf() || 0) - (a.data.pubDate?.valueOf() || 0),
+      (a, b) => (b.data.pubDate?.valueOf() || 0) - (a.data.pubDate?.valueOf() || 0),
     );
 
   const uniqueTags = [

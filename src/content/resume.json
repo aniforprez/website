@@ -134,7 +134,15 @@
     },
     {
       "name": "Frameworks",
-      "keywords": ["Backstage", "React", "Django", "Flask", "Express", "NextJS", "Rails"]
+      "keywords": [
+        "Backstage",
+        "React",
+        "Django",
+        "Flask",
+        "Express",
+        "NextJS",
+        "Rails"
+      ]
     },
     {
       "name": "Databases",

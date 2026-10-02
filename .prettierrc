@@ -1,4 +1,6 @@
 {
+  "printWidth": 88,
+  "proseWrap": "always",
   "plugins": ["prettier-plugin-astro", "prettier-plugin-tailwindcss"],
   "overrides": [
     {

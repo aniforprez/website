@@ -46,8 +46,7 @@ const filteredHeadings = generateToc(headings.filter((h) => h.depth <= 3));
     // loop to each section in the page
     for (let entry of entries) {
       // Get the heading of the section
-      const heading =
-        entry.target.querySelector<HTMLHeadingElement>("h2, h3, h4, h5");
+      const heading = entry.target.querySelector<HTMLHeadingElement>("h2, h3, h4, h5");
       if (!heading) return;
 
       const id = heading.getAttribute("id");

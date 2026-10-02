@@ -12,12 +12,8 @@ import { BLOG_DESCRIPTION_LONG, BLOG_TITLE } from "../../consts";
 import recs from "../../content/articles.json";
 
 export const getStaticPaths = (async ({ paginate }) => {
-  const posts = (await getCollection("blog")).filter(
-    (post) => !post.data.draft,
-  );
-  const reviews = (await getCollection("reviews")).filter(
-    (post) => !post.data.draft,
-  );
+  const posts = (await getCollection("blog")).filter((post) => !post.data.draft);
+  const reviews = (await getCollection("reviews")).filter((post) => !post.data.draft);
 
   const combined = [...posts, ...reviews].sort(
     (a, b) => (b.data.pubDate.valueOf() || 0) - (a.data.pubDate.valueOf() || 0),

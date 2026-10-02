@@ -59,7 +59,14 @@ const reviews = defineCollection({
         rating: z.number().max(10),
         draft: z.boolean().optional().default(false),
         type: z.enum(["review"]).optional().default("review"),
-        mediaType: z.enum(["manga", "book", "movie", "video game", "visual novel", "tv show"]),
+        mediaType: z.enum([
+          "manga",
+          "book",
+          "movie",
+          "video game",
+          "visual novel",
+          "tv show",
+        ]),
       })
       .refine((val) =>
         val.categories ? val.categories.push("review") : (val.categories = ["review"]),

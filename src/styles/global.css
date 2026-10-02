@@ -65,13 +65,12 @@ i {
 
 /* GitHub alert styling */
 .markdown-alert-note {
-  @apply p-4 border-l-4 border-l-blue-400 dark:border-l-blue-600
+  @apply border-l-4 border-l-blue-400 p-4 dark:border-l-blue-600;
 }
 
 .markdown-alert-title {
-  @apply font-semibold text-lg
+  @apply text-lg font-semibold;
 }
-
 
 /* Blog extras comment styling */
 .comments-widget {

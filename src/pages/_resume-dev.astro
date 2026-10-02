@@ -106,8 +106,7 @@ import "../styles/print.css";
       <div class="pt-2 text-sm">
         {resume.skills.map((skill) => (
           <div class="not-first:pt-1">
-            <span class="font-bold">{skill.name}:</span>{" "}
-            {skill.keywords.join(", ")}
+            <span class="font-bold">{skill.name}:</span> {skill.keywords.join(", ")}
           </div>
         ))}
       </div>
@@ -122,16 +121,9 @@ import "../styles/print.css";
               <span class="font-bold">{exp.name}</span>|
               <span class="font-light">{exp.position}</span>
               <span class="ml-auto">
-                {format(
-                  parse(exp.startDate, "yyyy-MM", new Date()),
-                  "LLL, yyyy",
-                )}{" "}
-                -{" "}
+                {format(parse(exp.startDate, "yyyy-MM", new Date()), "LLL, yyyy")} -{" "}
                 {exp.endDate
-                  ? format(
-                      parse(exp.endDate, "yyyy-MM", new Date()),
-                      "LLL, yyyy",
-                    )
+                  ? format(parse(exp.endDate, "yyyy-MM", new Date()), "LLL, yyyy")
                   : "Current"}
               </span>
             </div>
@@ -147,25 +139,16 @@ import "../styles/print.css";
       </div>
       <hr class="mt-4 mb-2 h-[1px] w-full border-dashed border-stone-300" />
       <div>
-        <h2 class="font-serif text-xl font-semibold tracking-wide">
-          Education
-        </h2>
+        <h2 class="font-serif text-xl font-semibold tracking-wide">Education</h2>
         <div class="pt-2 text-sm">
           {resume.education.map((edu) => (
             <div>
               <div class="flex pb-3">
                 <span class="font-bold">{edu.institution}</span>
                 <span class="ml-auto">
-                  {format(
-                    parse(edu.startDate, "yyyy", new Date()),
-                    "LLL, yyyy",
-                  )}{" "}
-                  -{" "}
+                  {format(parse(edu.startDate, "yyyy", new Date()), "LLL, yyyy")} -{" "}
                   {edu.endDate
-                    ? format(
-                        parse(edu.endDate, "yyyy", new Date()),
-                        "LLL, yyyy",
-                      )
+                    ? format(parse(edu.endDate, "yyyy", new Date()), "LLL, yyyy")
                     : "Current"}
                 </span>
               </div>

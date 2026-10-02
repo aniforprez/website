@@ -14,11 +14,7 @@ const { text } = Astro.props;
   aria-label="Spoilers!"
   aria-expanded="false"
 >
-  {text ? (
-    <span data-tippy-content="Click to reveal spoilers">{text}</span>
-  ) : (
-    <slot />
-  )}
+  {text ? <span data-tippy-content="Click to reveal spoilers">{text}</span> : <slot />}
 </spoiler-text>
 
 <script>
