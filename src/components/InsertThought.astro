@@ -1,6 +1,4 @@
 ---
-import { Image } from "astro:assets";
-
 import laughingman from "@assets/images/laughingman.gif";
 ---
 
@@ -9,8 +7,8 @@ import laughingman from "@assets/images/laughingman.gif";
     <slot />
   </div>
   <div class="shrink-0 p-2 sm:ml-0 [&>img]:m-0">
-    <Image
-      src={laughingman}
+    <img
+      src={laughingman.src}
       alt="Laughing man persona"
       width={70}
       height={70}
