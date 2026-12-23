@@ -181,6 +181,20 @@
         "ai"
       ],
       "description": "A great look at the history of capital and how it relates to the current technological zeitgeist"
+    },
+    {
+      "id": "16",
+      "author": "hbomberguy",
+      "title": "Adobe Must Die.",
+      "pubDate": "2026-12-20",
+      "description": "An exploration of the decline of Adobe products that expands into the rise and rule of the tech industry",
+      "categories": [
+        "technology",
+        "essay",
+        "big tech"
+      ],
+      "link": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+      "type": "video"
     }
   ]
 }
